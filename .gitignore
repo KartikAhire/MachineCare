@@ -1,0 +1,17 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# React dependencies
+node_modules/
+dist/
+
+# Private environment variables
+.env
+
+# VS Code settings
+.vscode/

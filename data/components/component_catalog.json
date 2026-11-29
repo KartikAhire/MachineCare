@@ -1,0 +1,151 @@
+
+{
+  "project": "Industrial Machine Error Resolution System",
+  "version": "1.0",
+  "components": [
+    {
+      "component_id": "COMP-001",
+      "component_name": "Electrical Control Panel",
+      "category": "Electrical System",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-002",
+      "component_name": "HMI",
+      "category": "Control Interface",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-003",
+      "component_name": "Industrial PC - Advantech IPC 510",
+      "category": "Computer System",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-004",
+      "component_name": "Cobot",
+      "category": "Robot System",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-005",
+      "component_name": "Industrial Camera System",
+      "category": "Vision System",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-006",
+      "component_name": "Bowl Feeder",
+      "category": "Feeding System",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-007",
+      "component_name": "Linear Feeder",
+      "category": "Feeding System",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-008",
+      "component_name": "Vertical Actuator",
+      "category": "Actuator System",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-009",
+      "component_name": "Horizontal Actuator",
+      "category": "Actuator System",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-010",
+      "component_name": "Servo Motor",
+      "category": "Motion Control",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-011",
+      "component_name": "Rotary Mechanism",
+      "category": "Motion Control",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-012",
+      "component_name": "Start, Reset and Emergency Controls",
+      "category": "Machine Operator Controls",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-013",
+      "component_name": "Operator Control Panel",
+      "category": "Machine Operator Controls",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-014",
+      "component_name": "Camera 1 - A-Hole",
+      "category": "Vision System - Camera 1",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-015",
+      "component_name": "Camera 2 - Body Face",
+      "category": "Vision System - Camera 2",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-016",
+      "component_name": "Camera 3 - Top Face",
+      "category": "Vision System - Camera 3",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-017",
+      "component_name": "Camera 4 - Seat",
+      "category": "Vision System - Camera 4",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-018",
+      "component_name": "Camera 5 - Z-Hole",
+      "category": "Vision System - Camera 5",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-019",
+      "component_name": "Camera 6 - Outer Surfaces",
+      "category": "Vision System - Camera 6",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-020",
+      "component_name": "Camera 7 - Bottom Face",
+      "category": "Vision System - Camera 7",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-021",
+      "component_name": "Part Present Sensor",
+      "category": "Sensor System",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-022",
+      "component_name": "Robot Emergency Stop",
+      "category": "Safety System",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-023",
+      "component_name": "OK/NOK Parts Output Bins",
+      "category": "Sorting System",
+      "status": "needs_confirmation"
+    },
+    {
+      "component_id": "COMP-024",
+      "component_name": "Demagnetising Unit",
+      "category": "Machine Process Equipment",
+      "status": "needs_confirmation"
+    }
+  ]
+}

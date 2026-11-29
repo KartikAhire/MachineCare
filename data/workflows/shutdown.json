@@ -1,0 +1,62 @@
+{
+  "workflow_name": "Machine Shutdown Workflow",
+  "version": "1.0",
+  "status": "needs_verification",
+  "steps": [
+    {
+      "step_id": 1,
+      "step_name": "Open HMI Directory",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 2,
+      "step_name": "Open Settings",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 3,
+      "step_name": "Select Next",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 4,
+      "step_name": "Enable Cycle Stop Mode",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 5,
+      "step_name": "Reset Station",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 6,
+      "step_name": "Return to Required Manual Mode",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 7,
+      "step_name": "Stop Vision Inspection Dashboard",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 8,
+      "step_name": "Close Python Inspection Software",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 9,
+      "step_name": "Stop Robot",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 10,
+      "step_name": "Switch OFF Station Controls",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 11,
+      "step_name": "Switch OFF Electrical Panel",
+      "status": "needs_verification"
+    }
+  ]
+}

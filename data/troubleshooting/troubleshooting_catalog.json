@@ -1,0 +1,1099 @@
+
+{
+  "project": "Industrial Machine Error Resolution System",
+  "version": "1.0",
+  "troubleshooting_guides": [
+    {
+      "guide_id": "GUIDE-001",
+      "error_id": "ERR-001",
+      "error_name": "Python Communication Error",
+      "meaning": "The Python inspection application may not be communicating correctly with another software component or machine interface.",
+      "symptoms": [
+        "Communication error displayed in the application",
+        "Inspection result is not received",
+        "Application waits for a response",
+        "Expected data is missing"
+      ],
+      "related_components": ["Python Inspection Software", "Industrial PC", "Machine Control System"],
+      "possible_causes": [
+        "Application or service is not running",
+        "Incorrect communication configuration",
+        "Network or socket connection interruption",
+        "Unexpected data format",
+        "Communication timeout"
+      ],
+      "checking_steps": [
+        "Record the exact error message and time.",
+        "Check whether the Python application is running.",
+        "Review application logs for connection or timeout errors.",
+        "Check the configured communication endpoint against approved documentation.",
+        "Ask qualified personnel to verify the machine communication interface."
+      ],
+      "resolution_steps": [
+        "Follow the approved software restart procedure if authorized.",
+        "Correct a confirmed software configuration issue using the approved configuration.",
+        "Escalate unresolved network, socket, or controller communication faults to the responsible engineer."
+      ],
+      "verification_steps": [
+        "Confirm the application starts without the communication error.",
+        "Confirm expected data is received.",
+        "Confirm the inspection application completes a test cycle under approved conditions."
+      ],
+      "safety_precautions": [
+        "Do not change PLC or machine communication settings without authorization.",
+        "Do not send unapproved control commands through a socket connection."
+      ],
+      "required_images": ["Python communication error screenshot", "Relevant application log screenshot"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-002",
+      "error_id": "ERR-002",
+      "error_name": "Cobot Motion / Picking Fault",
+      "meaning": "The cobot may be unable to complete an expected movement or part-picking operation.",
+      "symptoms": [
+        "Robot does not complete the picking operation",
+        "Robot reports a motion or program fault",
+        "Part is not picked or positioned correctly",
+        "Robot sequence stops unexpectedly"
+      ],
+      "related_components": ["Cobot", "Robot Controller", "Part Handling Station"],
+      "possible_causes": [
+        "Part is outside the expected picking position",
+        "Robot program or position issue",
+        "Gripper or tooling issue",
+        "Robot controller fault",
+        "Safety condition preventing movement"
+      ],
+      "checking_steps": [
+        "Record the displayed robot fault and program step.",
+        "Observe the robot area from a safe position.",
+        "Check whether the part is correctly presented.",
+        "Check the gripper and tooling visually without entering a hazardous area.",
+        "Ask an authorized robot technician to inspect controller diagnostics."
+      ],
+      "resolution_steps": [
+        "Follow the approved robot fault-recovery procedure.",
+        "Have an authorized technician inspect tooling, program positions, and controller faults.",
+        "Correct confirmed part-presentation problems using the approved procedure."
+      ],
+      "verification_steps": [
+        "Confirm the robot reports a normal status.",
+        "Verify the picking operation under an approved test procedure.",
+        "Confirm the part is handled and positioned correctly."
+      ],
+      "safety_precautions": [
+        "Keep outside the robot's safeguarded operating area.",
+        "Never enter the robot cell while movement is possible.",
+        "Only authorized personnel may perform robot recovery or teach operations."
+      ],
+      "required_images": ["Robot fault screen", "Gripper and part-picking position"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-003",
+      "error_id": "ERR-003",
+      "error_name": "Vertical Actuator Position Fault",
+      "meaning": "The vertical actuator may not have reached its expected position within the configured sequence.",
+      "symptoms": [
+        "Vertical movement does not complete",
+        "Machine waits for position confirmation",
+        "Position fault appears",
+        "Inspection sequence stops"
+      ],
+      "related_components": ["Vertical Actuator", "Actuator Drive", "Position Sensors"],
+      "possible_causes": [
+        "Mechanical obstruction",
+        "Position sensor or feedback issue",
+        "Actuator drive fault",
+        "Air or power supply issue if applicable",
+        "Incorrect movement configuration"
+      ],
+      "checking_steps": [
+        "Record the exact displayed fault.",
+        "Observe the actuator position from a safe location.",
+        "Check for visible obstruction without touching moving parts.",
+        "Review available drive and sensor diagnostics through authorized interfaces.",
+        "Ask qualified maintenance personnel to inspect the actuator."
+      ],
+      "resolution_steps": [
+        "Remove an obstruction only under the approved isolation and maintenance procedure.",
+        "Have qualified personnel inspect the actuator, drive, and position feedback.",
+        "Correct confirmed mechanical or configuration issues using approved procedures."
+      ],
+      "verification_steps": [
+        "Confirm the fault is cleared through the approved procedure.",
+        "Verify the actuator reaches its specified position.",
+        "Confirm the machine sequence completes its authorized test."
+      ],
+      "safety_precautions": [
+        "Do not place hands near moving actuator parts.",
+        "Isolate hazardous energy before maintenance.",
+        "Never bypass position sensors or safety interlocks."
+      ],
+      "required_images": ["Vertical actuator", "Position fault display"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-004",
+      "error_id": "ERR-004",
+      "error_name": "Horizontal Actuator Position Fault",
+      "meaning": "The horizontal actuator may not have reached its expected position.",
+      "symptoms": [
+        "Horizontal movement is incomplete",
+        "Machine waits for a position signal",
+        "Position fault is displayed",
+        "Part transfer sequence stops"
+      ],
+      "related_components": ["Horizontal Actuator", "Actuator Drive", "Position Sensors"],
+      "possible_causes": [
+        "Mechanical obstruction",
+        "Position feedback issue",
+        "Actuator drive fault",
+        "Power or air supply issue if applicable",
+        "Incorrect movement configuration"
+      ],
+      "checking_steps": [
+        "Record the fault message and machine sequence step.",
+        "Observe the actuator from a safe location.",
+        "Look for visible obstruction without reaching into the mechanism.",
+        "Review available sensor and drive diagnostics.",
+        "Request qualified maintenance inspection."
+      ],
+      "resolution_steps": [
+        "Follow the approved isolation procedure before mechanical inspection.",
+        "Have qualified personnel inspect the actuator and its feedback devices.",
+        "Correct confirmed drive or configuration issues according to approved documentation."
+      ],
+      "verification_steps": [
+        "Confirm the actuator reaches the specified position.",
+        "Confirm position feedback is normal.",
+        "Verify the approved machine test sequence."
+      ],
+      "safety_precautions": [
+        "Keep clear of moving mechanisms.",
+        "Isolate hazardous energy before maintenance.",
+        "Do not bypass sensors or interlocks."
+      ],
+      "required_images": ["Horizontal actuator", "Position fault display"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-005",
+      "error_id": "ERR-005",
+      "error_name": "Servo Motor Error",
+      "meaning": "The servo system may have reported a drive, motor, feedback, or motion-related fault.",
+      "symptoms": [
+        "Servo fault displayed",
+        "Rotary movement does not complete",
+        "Positioning is unavailable",
+        "Machine sequence stops"
+      ],
+      "related_components": ["Servo Motor", "Servo Drive", "Rotary Mechanism"],
+      "possible_causes": [
+        "Servo drive alarm",
+        "Motor or feedback cable issue",
+        "Overload or mechanical resistance",
+        "Power supply issue",
+        "Position or motion configuration problem"
+      ],
+      "checking_steps": [
+        "Record the exact servo alarm code.",
+        "Observe the servo drive display from a safe location.",
+        "Check available motor and drive status information.",
+        "Review approved maintenance records for repeated faults.",
+        "Ask a qualified servo technician to inspect the system."
+      ],
+      "resolution_steps": [
+        "Follow the manufacturer's fault-specific recovery procedure.",
+        "Have qualified personnel inspect motor, drive, feedback, and mechanical load.",
+        "Do not change servo parameters without engineering authorization."
+      ],
+      "verification_steps": [
+        "Confirm the servo drive reports normal status.",
+        "Verify positioning under the approved test procedure.",
+        "Confirm no abnormal noise, vibration, or repeated alarm occurs."
+      ],
+      "safety_precautions": [
+        "Electrical and servo-drive work must be performed by qualified personnel.",
+        "Isolate hazardous energy before maintenance.",
+        "Do not force the motor or rotary mechanism manually."
+      ],
+      "required_images": ["Servo motor", "Servo drive alarm display"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-006",
+      "error_id": "ERR-006",
+      "error_name": "Linear Feeder Error",
+      "meaning": "The linear feeder may not be transferring or presenting parts as expected.",
+      "symptoms": [
+        "Parts stop moving along the track",
+        "Feeding becomes irregular",
+        "Machine waits for a part",
+        "Feeder-related fault appears"
+      ],
+      "related_components": ["Linear Feeder", "Bowl Feeder", "Part Detection Sensors"],
+      "possible_causes": [
+        "Part jam or obstruction",
+        "Incorrect part orientation",
+        "Feeder drive or vibration issue",
+        "Sensor detection issue",
+        "Insufficient part supply"
+      ],
+      "checking_steps": [
+        "Observe the feeding track from a safe location.",
+        "Check whether parts are arriving from the bowl feeder.",
+        "Look for visible jams or incorrect orientation.",
+        "Review available feeder and sensor status.",
+        "Record when the feeding problem occurs."
+      ],
+      "resolution_steps": [
+        "Clear a jam only after following the approved isolation procedure.",
+        "Have maintenance personnel inspect feeder settings and mechanical condition.",
+        "Correct confirmed sensor or supply problems using approved procedures."
+      ],
+      "verification_steps": [
+        "Confirm parts move along the track consistently.",
+        "Confirm the next station receives parts correctly.",
+        "Observe an approved test cycle."
+      ],
+      "safety_precautions": [
+        "Do not reach into a moving feeder.",
+        "Isolate the equipment before clearing a jam.",
+        "Do not change feeder settings without authorization."
+      ],
+      "required_images": ["Linear feeder track", "Feeder error display"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-007",
+      "error_id": "ERR-007",
+      "error_name": "Part Not Reached in Linear Feeder",
+      "meaning": "A part may not have reached the expected detection or transfer position.",
+      "symptoms": [
+        "Machine waits for a part",
+        "Part-present status is not received",
+        "Feeding sequence stops",
+        "Part is missing at the next station"
+      ],
+      "related_components": ["Linear Feeder", "Bowl Feeder", "Part Present Sensor"],
+      "possible_causes": [
+        "Part supply interruption",
+        "Part jam",
+        "Incorrect part orientation",
+        "Sensor detection issue",
+        "Feeder movement issue"
+      ],
+      "checking_steps": [
+        "Observe whether parts are present along the feeder track.",
+        "Check whether the bowl feeder is supplying parts.",
+        "Look for visible obstruction from a safe position.",
+        "Review part detection status using the approved interface.",
+        "Record the station where the part stops."
+      ],
+      "resolution_steps": [
+        "Follow the approved isolation procedure before clearing a jam.",
+        "Have maintenance personnel inspect the feeder and sensor.",
+        "Correct confirmed part-supply or orientation problems."
+      ],
+      "verification_steps": [
+        "Confirm a part reaches the expected position.",
+        "Confirm the detection status changes correctly.",
+        "Verify the approved feeding sequence."
+      ],
+      "safety_precautions": [
+        "Do not manually push parts into moving mechanisms.",
+        "Keep hands away from feeder tracks during operation.",
+        "Do not bypass part detection sensors."
+      ],
+      "required_images": ["Linear feeder part position", "Part detection sensor"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-008",
+      "error_id": "ERR-008",
+      "error_name": "Vertical Actuator Dropping Part",
+      "meaning": "A part may not be retained securely during vertical actuator movement.",
+      "symptoms": [
+        "Part falls during movement",
+        "Part is missing at the next station",
+        "Part handling sequence becomes incomplete",
+        "Repeated picking or placement failure"
+      ],
+      "related_components": ["Vertical Actuator", "Part Handling Station", "Cobot"],
+      "possible_causes": [
+        "Gripping or holding mechanism issue",
+        "Incorrect part positioning",
+        "Worn or damaged tooling",
+        "Unexpected movement or vibration",
+        "Incorrect handling sequence"
+      ],
+      "checking_steps": [
+        "Stop the inspection process according to the approved procedure if a dropped part creates a hazard.",
+        "Observe the part and tooling from a safe location.",
+        "Record the movement stage at which the part drops.",
+        "Ask maintenance personnel to inspect the holding mechanism.",
+        "Check the approved handling procedure for the affected part."
+      ],
+      "resolution_steps": [
+        "Have qualified personnel inspect tooling and the holding mechanism.",
+        "Replace damaged tooling only through the approved maintenance process.",
+        "Review movement and handling settings with the responsible engineer."
+      ],
+      "verification_steps": [
+        "Confirm the part is held securely under the approved test procedure.",
+        "Confirm correct transfer and placement.",
+        "Check that no part damage or repeated dropping occurs."
+      ],
+      "safety_precautions": [
+        "Never place hands under a suspended or moving part.",
+        "Isolate hazardous energy before mechanical inspection.",
+        "Do not defeat gripping or safety devices."
+      ],
+      "required_images": ["Vertical actuator holding position", "Part handling mechanism"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-009",
+      "error_id": "ERR-009",
+      "error_name": "Waiting for Signal / Camera",
+      "meaning": "The inspection sequence may be waiting for an expected camera response or communication signal.",
+      "symptoms": [
+        "Inspection sequence remains waiting",
+        "Camera image is not updated",
+        "Inspection result is delayed",
+        "Signal timeout may appear"
+      ],
+      "related_components": ["Industrial Cameras", "Industrial PC", "Inspection Software", "Machine Control System"],
+      "possible_causes": [
+        "Camera not available",
+        "Trigger not received",
+        "Image acquisition delay",
+        "Communication interruption",
+        "Inspection application not responding"
+      ],
+      "checking_steps": [
+        "Record the waiting message and affected camera number.",
+        "Check camera status in the approved inspection application.",
+        "Check whether a new image is visible.",
+        "Review application logs for trigger or timeout messages.",
+        "Ask an engineer to verify the signal sequence."
+      ],
+      "resolution_steps": [
+        "Follow the approved camera recovery procedure.",
+        "Have the responsible engineer inspect trigger and communication configuration.",
+        "Restart software only through the approved procedure and when authorized."
+      ],
+      "verification_steps": [
+        "Confirm the expected camera is detected.",
+        "Confirm a new image is acquired.",
+        "Confirm the inspection sequence completes normally."
+      ],
+      "safety_precautions": [
+        "Do not bypass camera or machine sequence checks.",
+        "Do not modify controller signals without authorization."
+      ],
+      "required_images": ["Waiting for camera screenshot", "Camera status screen"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-010",
+      "error_id": "ERR-010",
+      "error_name": "Inspection Software License Error",
+      "meaning": "The inspection software may not be able to validate or access its required license.",
+      "symptoms": [
+        "License warning appears",
+        "Inspection software does not start",
+        "A license-related feature is unavailable",
+        "Software reports an activation or validation problem"
+      ],
+      "related_components": ["Inspection Software", "Industrial PC"],
+      "possible_causes": [
+        "License service unavailable",
+        "License expiration",
+        "License configuration issue",
+        "License server communication problem",
+        "Hardware or software environment change"
+      ],
+      "checking_steps": [
+        "Record the exact license message.",
+        "Identify the affected software and version.",
+        "Check license status using the authorized license utility.",
+        "Review the approved license documentation.",
+        "Contact the software administrator or vendor if required."
+      ],
+      "resolution_steps": [
+        "Restore license access through the authorized administrator.",
+        "Follow the software vendor's license recovery procedure.",
+        "Escalate expired or invalid licenses to the responsible software owner."
+      ],
+      "verification_steps": [
+        "Confirm the license is recognized as valid.",
+        "Confirm the inspection software starts normally.",
+        "Verify the required inspection features are available."
+      ],
+      "safety_precautions": [
+        "Do not use unauthorized license keys or activation tools.",
+        "Do not bypass software licensing or security controls."
+      ],
+      "required_images": ["License error screenshot", "Authorized license status screen"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-011",
+      "error_id": "ERR-011",
+      "error_name": "PC Automatic Shutdown",
+      "meaning": "The industrial PC may shut down unexpectedly during machine operation or inspection.",
+      "symptoms": [
+        "Inspection application closes unexpectedly",
+        "Industrial PC powers off or restarts",
+        "Inspection data may be interrupted",
+        "Machine reports loss of computer communication"
+      ],
+      "related_components": ["Industrial PC", "Electrical Control Panel", "Inspection Software"],
+      "possible_causes": [
+        "Power supply interruption",
+        "PC overheating",
+        "Operating system crash",
+        "Hardware fault",
+        "Unexpected shutdown configuration"
+      ],
+      "checking_steps": [
+        "Record the shutdown time and operating conditions.",
+        "Check whether the PC restarted automatically.",
+        "Review operating system event logs if authorized.",
+        "Observe external ventilation and temperature indicators.",
+        "Ask qualified IT or electrical personnel to inspect power and hardware."
+      ],
+      "resolution_steps": [
+        "Have qualified personnel investigate power and thermal conditions.",
+        "Review operating system crash information.",
+        "Correct confirmed software or hardware issues through approved procedures."
+      ],
+      "verification_steps": [
+        "Confirm the PC remains operational during an approved observation period.",
+        "Confirm inspection software starts normally.",
+        "Confirm communication with required machine applications is restored."
+      ],
+      "safety_precautions": [
+        "Do not open the industrial PC or electrical panel while energized.",
+        "Do not repeatedly power-cycle equipment with an unresolved fault.",
+        "Protect inspection records before any approved maintenance activity."
+      ],
+      "required_images": ["Industrial PC status", "Operating system event log"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-012",
+      "error_id": "ERR-012",
+      "error_name": "Storage Full",
+      "meaning": "The industrial PC may have insufficient available storage for inspection images, logs, or application data.",
+      "symptoms": [
+        "Low disk space warning",
+        "Inspection images cannot be saved",
+        "Application reports a storage error",
+        "Reports or logs are not updated"
+      ],
+      "related_components": ["Industrial PC", "Data Storage System", "Inspection Software"],
+      "possible_causes": [
+        "Inspection images accumulating",
+        "Large application logs",
+        "Insufficient storage capacity",
+        "Backup or cleanup process failure",
+        "Unexpected data growth"
+      ],
+      "checking_steps": [
+        "Check available disk space using the approved operating system interface.",
+        "Identify which storage volume is reporting low capacity.",
+        "Review storage usage with the authorized administrator.",
+        "Check whether image and log retention processes are operating.",
+        "Record the available space and warning message."
+      ],
+      "resolution_steps": [
+        "Arrange approved archiving or backup of required inspection records.",
+        "Remove data only under the authorized retention policy.",
+        "Ask IT to investigate storage capacity or cleanup configuration.",
+        "Expand storage only through the approved change process."
+      ],
+      "verification_steps": [
+        "Confirm sufficient storage space is available.",
+        "Confirm inspection images and logs can be saved.",
+        "Confirm the storage warning no longer appears."
+      ],
+      "safety_precautions": [
+        "Never delete unknown machine data or inspection records.",
+        "Do not format or repartition machine storage without authorization.",
+        "Maintain required traceability and retention records."
+      ],
+      "required_images": ["Storage capacity screenshot", "Storage warning screenshot"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-013",
+      "error_id": "ERR-013",
+      "error_name": "Repeated NOK for 5 Parts",
+      "meaning": "Five consecutive inspected parts may have been classified as NOK according to the documented inspection condition.",
+      "symptoms": [
+        "Repeated NOK results",
+        "Machine warning or stop condition",
+        "Several parts classified as rejected",
+        "Inspection results show a repeated pattern"
+      ],
+      "related_components": ["Inspection System", "Industrial Cameras", "Inspection Software", "OK/NOK Parts Output Bins"],
+      "possible_causes": [
+        "Actual repeated part defects",
+        "Incorrect part presentation",
+        "Camera image or lighting variation",
+        "Inspection parameter or recipe issue",
+        "Incorrect part identification or loading"
+      ],
+      "checking_steps": [
+        "Record the affected part IDs and inspection timestamps.",
+        "Review the individual camera results for the five parts.",
+        "Compare the NOK images with approved reference images.",
+        "Check whether the same inspection feature fails repeatedly.",
+        "Ask the quality or process engineer to confirm whether the parts are genuinely defective."
+      ],
+      "resolution_steps": [
+        "Follow the approved procedure for segregating NOK parts.",
+        "Have the quality team inspect the rejected samples.",
+        "Ask the vision engineer to review image quality and inspection configuration.",
+        "Do not change acceptance thresholds without engineering and quality authorization."
+      ],
+      "verification_steps": [
+        "Confirm the suspected cause with the responsible team.",
+        "Use approved reference parts or test samples for validation.",
+        "Confirm inspection results are consistent with approved quality criteria."
+      ],
+      "safety_precautions": [
+        "Do not classify rejected parts as OK without quality approval.",
+        "Do not alter inspection limits to hide repeated NOK results.",
+        "Maintain part traceability."
+      ],
+      "required_images": ["Five consecutive NOK results", "Camera-wise inspection images", "Inspection result report"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-014",
+      "error_id": "ERR-014",
+      "error_name": "Only 6 of 7 Cameras Detected",
+      "meaning": "The inspection application may detect only six cameras when seven are expected.",
+      "symptoms": [
+        "One camera is missing from the application",
+        "Camera count shows six instead of seven",
+        "One inspection view is unavailable",
+        "Inspection sequence waits for a missing camera"
+      ],
+      "related_components": ["Industrial Camera System", "Camera 1 - A-Hole", "Camera 2 - Body Face", "Camera 3 - Top Face", "Camera 4 - Seat", "Camera 5 - Z-Hole", "Camera 6 - Outer Surfaces", "Camera 7 - Bottom Face", "Industrial PC"],
+      "possible_causes": [
+        "Camera power or connection issue",
+        "Network or communication interruption",
+        "Camera configuration issue",
+        "Camera hardware fault",
+        "Camera service or driver issue"
+      ],
+      "checking_steps": [
+        "Identify which camera number is missing.",
+        "Check the camera list in the approved inspection software.",
+        "Record camera status and any displayed error.",
+        "Review available application logs.",
+        "Ask qualified personnel to inspect the camera connection and hardware."
+      ],
+      "resolution_steps": [
+        "Follow the approved camera recovery procedure.",
+        "Have qualified personnel inspect the missing camera and its connection.",
+        "Correct confirmed configuration or software issues through the approved process."
+      ],
+      "verification_steps": [
+        "Confirm all seven cameras are detected.",
+        "Confirm each camera can acquire an image.",
+        "Confirm the approved inspection sequence completes."
+      ],
+      "safety_precautions": [
+        "Do not disconnect or reconnect energized camera wiring unless the approved procedure permits it.",
+        "Do not bypass a missing camera in the inspection sequence."
+      ],
+      "required_images": ["Seven-camera application list", "Missing camera status", "Camera identification label"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-015",
+      "error_id": "ERR-015",
+      "error_name": "Camera 1 A-Hole Image Acquisition Failure",
+      "meaning": "Camera 1 may not be acquiring or displaying the expected A-hole inspection image.",
+      "symptoms": [
+        "Camera 1 image is missing",
+        "A-hole inspection image is not updated",
+        "Camera 1 acquisition error appears",
+        "Inspection sequence waits for Camera 1"
+      ],
+      "related_components": ["Camera 1 - A-Hole", "Industrial PC", "Inspection Software"],
+      "possible_causes": [
+        "Camera unavailable",
+        "Trigger or acquisition issue",
+        "Communication interruption",
+        "Lighting issue",
+        "Inspection software configuration issue"
+      ],
+      "checking_steps": [
+        "Open the approved camera status screen.",
+        "Confirm Camera 1 is detected.",
+        "Check whether an A-hole image is available.",
+        "Review the acquisition log for Camera 1.",
+        "Ask the vision engineer to inspect trigger, lighting, and connection configuration."
+      ],
+      "resolution_steps": [
+        "Follow the approved Camera 1 recovery procedure.",
+        "Have qualified personnel correct confirmed connection or lighting issues.",
+        "Have the vision engineer verify acquisition configuration."
+      ],
+      "verification_steps": [
+        "Confirm Camera 1 acquires a new image.",
+        "Confirm the A-hole inspection view is correct.",
+        "Confirm the inspection application processes the image."
+      ],
+      "safety_precautions": [
+        "Do not change camera exposure or inspection parameters without authorization.",
+        "Do not bypass the A-hole inspection."
+      ],
+      "required_images": ["Camera 1 A-hole image", "Camera 1 status screen"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-016",
+      "error_id": "ERR-016",
+      "error_name": "Camera 2 Body Face Image Acquisition Failure",
+      "meaning": "Camera 2 may not be acquiring or displaying the expected body-face inspection image.",
+      "symptoms": [
+        "Camera 2 image is missing",
+        "Body-face view is not updated",
+        "Camera 2 acquisition error appears",
+        "Inspection sequence waits for Camera 2"
+      ],
+      "related_components": ["Camera 2 - Body Face", "Industrial PC", "Inspection Software"],
+      "possible_causes": [
+        "Camera unavailable",
+        "Trigger or acquisition issue",
+        "Communication interruption",
+        "Lighting issue",
+        "Inspection software configuration issue"
+      ],
+      "checking_steps": [
+        "Check Camera 2 detection status.",
+        "Check whether the body-face image is available.",
+        "Review Camera 2 acquisition logs.",
+        "Record the error and time.",
+        "Ask the vision engineer to verify the camera setup."
+      ],
+      "resolution_steps": [
+        "Follow the approved Camera 2 recovery procedure.",
+        "Have qualified personnel inspect camera connections and lighting.",
+        "Correct confirmed software configuration issues through the approved process."
+      ],
+      "verification_steps": [
+        "Confirm Camera 2 acquires a new image.",
+        "Confirm the body-face view is correct.",
+        "Confirm image processing completes successfully."
+      ],
+      "safety_precautions": [
+        "Do not modify inspection parameters without authorization.",
+        "Do not bypass body-face inspection."
+      ],
+      "required_images": ["Camera 2 body-face image", "Camera 2 status screen"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-017",
+      "error_id": "ERR-017",
+      "error_name": "Camera 3 Top Face Image Acquisition Failure",
+      "meaning": "Camera 3 may not be acquiring or displaying the expected top-face inspection image.",
+      "symptoms": [
+        "Camera 3 image is missing",
+        "Top-face view is not updated",
+        "Camera 3 acquisition error appears",
+        "Inspection sequence waits for Camera 3"
+      ],
+      "related_components": ["Camera 3 - Top Face", "Industrial PC", "Inspection Software"],
+      "possible_causes": [
+        "Camera unavailable",
+        "Trigger or acquisition issue",
+        "Communication interruption",
+        "Lighting issue",
+        "Inspection software configuration issue"
+      ],
+      "checking_steps": [
+        "Check Camera 3 detection status.",
+        "Check whether the top-face image is available.",
+        "Review Camera 3 acquisition logs.",
+        "Record the error and time.",
+        "Ask the vision engineer to verify the camera setup."
+      ],
+      "resolution_steps": [
+        "Follow the approved Camera 3 recovery procedure.",
+        "Have qualified personnel inspect camera connections and lighting.",
+        "Correct confirmed software configuration issues through the approved process."
+      ],
+      "verification_steps": [
+        "Confirm Camera 3 acquires a new image.",
+        "Confirm the top-face view is correct.",
+        "Confirm image processing completes successfully."
+      ],
+      "safety_precautions": [
+        "Do not modify inspection parameters without authorization.",
+        "Do not bypass top-face inspection."
+      ],
+      "required_images": ["Camera 3 top-face image", "Camera 3 status screen"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-018",
+      "error_id": "ERR-018",
+      "error_name": "Camera 4 Seat Image Acquisition Failure",
+      "meaning": "Camera 4 may not be acquiring or displaying the expected seat inspection image.",
+      "symptoms": [
+        "Camera 4 image is missing",
+        "Seat view is not updated",
+        "Camera 4 acquisition error appears",
+        "Inspection sequence waits for Camera 4"
+      ],
+      "related_components": ["Camera 4 - Seat", "Industrial PC", "Inspection Software"],
+      "possible_causes": [
+        "Camera unavailable",
+        "Trigger or acquisition issue",
+        "Communication interruption",
+        "Lighting issue",
+        "Inspection software configuration issue"
+      ],
+      "checking_steps": [
+        "Check Camera 4 detection status.",
+        "Check whether the seat image is available.",
+        "Review Camera 4 acquisition logs.",
+        "Record the error and time.",
+        "Ask the vision engineer to verify the camera setup."
+      ],
+      "resolution_steps": [
+        "Follow the approved Camera 4 recovery procedure.",
+        "Have qualified personnel inspect camera connections and lighting.",
+        "Correct confirmed software configuration issues through the approved process."
+      ],
+      "verification_steps": [
+        "Confirm Camera 4 acquires a new image.",
+        "Confirm the seat view is correct.",
+        "Confirm image processing completes successfully."
+      ],
+      "safety_precautions": [
+        "Do not modify inspection parameters without authorization.",
+        "Do not bypass seat inspection."
+      ],
+      "required_images": ["Camera 4 seat image", "Camera 4 status screen"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-019",
+      "error_id": "ERR-019",
+      "error_name": "Camera 5 Z-Hole Image Acquisition Failure",
+      "meaning": "Camera 5 may not be acquiring or displaying the expected Z-hole inspection image.",
+      "symptoms": [
+        "Camera 5 image is missing",
+        "Z-hole view is not updated",
+        "Camera 5 acquisition error appears",
+        "Inspection sequence waits for Camera 5"
+      ],
+      "related_components": ["Camera 5 - Z-Hole", "Industrial PC", "Inspection Software"],
+      "possible_causes": [
+        "Camera unavailable",
+        "Trigger or acquisition issue",
+        "Communication interruption",
+        "Lighting issue",
+        "Inspection software configuration issue"
+      ],
+      "checking_steps": [
+        "Check Camera 5 detection status.",
+        "Check whether the Z-hole image is available.",
+        "Review Camera 5 acquisition logs.",
+        "Record the error and time.",
+        "Ask the vision engineer to verify the camera setup."
+      ],
+      "resolution_steps": [
+        "Follow the approved Camera 5 recovery procedure.",
+        "Have qualified personnel inspect camera connections and lighting.",
+        "Correct confirmed software configuration issues through the approved process."
+      ],
+      "verification_steps": [
+        "Confirm Camera 5 acquires a new image.",
+        "Confirm the Z-hole view is correct.",
+        "Confirm image processing completes successfully."
+      ],
+      "safety_precautions": [
+        "Do not modify inspection parameters without authorization.",
+        "Do not bypass Z-hole inspection."
+      ],
+      "required_images": ["Camera 5 Z-hole image", "Camera 5 status screen"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-020",
+      "error_id": "ERR-020",
+      "error_name": "Camera 6 Outer Surface Image Acquisition Failure",
+      "meaning": "Camera 6 may not be acquiring or displaying the expected outer-surface inspection images.",
+      "symptoms": [
+        "Camera 6 image is missing",
+        "Outer-surface view is not updated",
+        "Camera 6 acquisition error appears",
+        "Inspection sequence waits for Camera 6"
+      ],
+      "related_components": ["Camera 6 - Outer Surfaces", "Industrial PC", "Inspection Software"],
+      "possible_causes": [
+        "Camera unavailable",
+        "Trigger or acquisition issue",
+        "Communication interruption",
+        "Lighting issue",
+        "Inspection software configuration issue"
+      ],
+      "checking_steps": [
+        "Check Camera 6 detection status.",
+        "Check whether outer-surface images are available.",
+        "Review Camera 6 acquisition logs.",
+        "Record the error and time.",
+        "Ask the vision engineer to verify the camera setup."
+      ],
+      "resolution_steps": [
+        "Follow the approved Camera 6 recovery procedure.",
+        "Have qualified personnel inspect camera connections and lighting.",
+        "Correct confirmed software configuration issues through the approved process."
+      ],
+      "verification_steps": [
+        "Confirm Camera 6 acquires new images.",
+        "Confirm the outer-surface views are correct.",
+        "Confirm image processing completes successfully."
+      ],
+      "safety_precautions": [
+        "Do not modify inspection parameters without authorization.",
+        "Do not bypass outer-surface inspection."
+      ],
+      "required_images": ["Camera 6 outer-surface images", "Camera 6 status screen"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-021",
+      "error_id": "ERR-021",
+      "error_name": "Camera 7 Bottom Face Image Acquisition Failure",
+      "meaning": "Camera 7 may not be acquiring or displaying the expected bottom-face inspection image.",
+      "symptoms": [
+        "Camera 7 image is missing",
+        "Bottom-face view is not updated",
+        "Camera 7 acquisition error appears",
+        "Inspection sequence waits for Camera 7"
+      ],
+      "related_components": ["Camera 7 - Bottom Face", "Industrial PC", "Inspection Software"],
+      "possible_causes": [
+        "Camera unavailable",
+        "Trigger or acquisition issue",
+        "Communication interruption",
+        "Lighting issue",
+        "Inspection software configuration issue"
+      ],
+      "checking_steps": [
+        "Check Camera 7 detection status.",
+        "Check whether the bottom-face image is available.",
+        "Review Camera 7 acquisition logs.",
+        "Record the error and time.",
+        "Ask the vision engineer to verify the camera setup."
+      ],
+      "resolution_steps": [
+        "Follow the approved Camera 7 recovery procedure.",
+        "Have qualified personnel inspect camera connections and lighting.",
+        "Correct confirmed software configuration issues through the approved process."
+      ],
+      "verification_steps": [
+        "Confirm Camera 7 acquires a new image.",
+        "Confirm the bottom-face view is correct.",
+        "Confirm image processing completes successfully."
+      ],
+      "safety_precautions": [
+        "Do not modify inspection parameters without authorization.",
+        "Do not bypass bottom-face inspection."
+      ],
+      "required_images": ["Camera 7 bottom-face image", "Camera 7 status screen"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-022",
+      "error_id": "ERR-022",
+      "error_name": "Part Present Sensor Detection Failure",
+      "meaning": "The part-present sensor may not be reporting the expected part detection status.",
+      "symptoms": [
+        "Part is physically present but not detected",
+        "Machine waits for part confirmation",
+        "Sensor status does not change as expected",
+        "Part handling sequence stops"
+      ],
+      "related_components": ["Part Present Sensor", "Machine Control System", "Part Handling Station"],
+      "possible_causes": [
+        "Sensor alignment issue",
+        "Dirty or obstructed sensing area",
+        "Sensor power or connection issue",
+        "Incorrect sensing distance",
+        "Sensor hardware fault"
+      ],
+      "checking_steps": [
+        "Observe the sensor indicator from a safe location.",
+        "Check whether the sensing area is visibly obstructed.",
+        "Compare physical part presence with the displayed sensor status.",
+        "Record the sensor indication and machine message.",
+        "Ask qualified personnel to inspect sensor alignment and wiring."
+      ],
+      "resolution_steps": [
+        "Clean or adjust the sensor only through the approved maintenance procedure.",
+        "Have qualified personnel inspect the sensor and connection.",
+        "Replace a confirmed faulty sensor using the approved part and procedure."
+      ],
+      "verification_steps": [
+        "Confirm the sensor detects the part correctly.",
+        "Confirm the displayed status matches the physical condition.",
+        "Verify the approved part detection sequence."
+      ],
+      "safety_precautions": [
+        "Do not bypass or short sensor connections.",
+        "Do not reach into moving machinery.",
+        "Isolate hazardous energy before maintenance."
+      ],
+      "required_images": ["Part present sensor", "Sensor indicator", "Part detection position"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-023",
+      "error_id": "ERR-023",
+      "error_name": "Robot Emergency Stop Active",
+      "meaning": "An emergency-stop condition associated with the robot system may be active.",
+      "symptoms": [
+        "Robot movement is stopped",
+        "Emergency-stop status is displayed",
+        "Robot controller reports a safety condition",
+        "Robot operation cannot continue"
+      ],
+      "related_components": ["Robot Emergency Stop", "Cobot", "Robot Controller", "Safety System"],
+      "possible_causes": [
+        "Emergency-stop button has been pressed",
+        "Another safety device has activated",
+        "Safety circuit fault",
+        "Robot controller safety status issue"
+      ],
+      "checking_steps": [
+        "Keep clear of the robot operating area.",
+        "Identify the displayed emergency-stop or safety message.",
+        "Check the emergency-stop button status visually without attempting to bypass it.",
+        "Notify the authorized machine operator or safety-maintenance team.",
+        "Have qualified personnel identify the reason for the safety stop."
+      ],
+      "resolution_steps": [
+        "Remove the hazard before any recovery action.",
+        "Follow the approved site emergency-stop recovery procedure.",
+        "Only authorized personnel may release the emergency-stop condition and perform the required safety checks.",
+        "Escalate any safety circuit fault to qualified personnel."
+      ],
+      "verification_steps": [
+        "Confirm the hazard has been removed.",
+        "Confirm the safety system reports its approved normal state.",
+        "Perform the required authorized safety checks before returning to operation."
+      ],
+      "safety_precautions": [
+        "Never bypass, bridge, disable, or modify an emergency-stop circuit.",
+        "Never reset an emergency stop while the hazard remains.",
+        "Only authorized personnel may restore robot operation."
+      ],
+      "required_images": ["Robot emergency-stop device", "Robot safety status display"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-024",
+      "error_id": "ERR-024",
+      "error_name": "OK/NOK Part Sorting or Collection Failure",
+      "meaning": "Inspected parts may not be reaching or being collected in their intended OK or NOK output areas.",
+      "symptoms": [
+        "Part is missing from the expected output area",
+        "Part appears in an unexpected collection area",
+        "Output collection is incomplete",
+        "Sorting sequence is interrupted"
+      ],
+      "related_components": ["OK/NOK Parts Output Bins", "Part Handling Station", "Inspection System", "Cobot"],
+      "possible_causes": [
+        "Part handling or transfer issue",
+        "Incorrect sorting information",
+        "Output area obstruction",
+        "Collection bin full or incorrectly positioned",
+        "Sorting mechanism issue"
+      ],
+      "checking_steps": [
+        "Record the part ID and its inspection result.",
+        "Compare the expected result with the actual collection area.",
+        "Visually inspect the output bins from a safe position.",
+        "Check whether the inspection result is available in the application.",
+        "Ask the responsible engineer to verify the sorting sequence."
+      ],
+      "resolution_steps": [
+        "Segregate affected parts according to the approved quality procedure.",
+        "Have qualified personnel inspect the transfer and sorting mechanism.",
+        "Correct confirmed output-bin or part-handling issues using approved procedures.",
+        "Review sorting logic with the responsible automation engineer."
+      ],
+      "verification_steps": [
+        "Use approved test parts to verify the intended output path.",
+        "Confirm OK and NOK parts are collected in their designated areas.",
+        "Confirm inspection records match the physical output."
+      ],
+      "safety_precautions": [
+        "Do not reach into an operating sorting mechanism.",
+        "Isolate hazardous energy before clearing an obstruction.",
+        "Never mix unverified NOK parts with accepted parts."
+      ],
+      "required_images": ["OK/NOK output bins", "Part sorting area", "Inspection result record"],
+      "documentation_status": "pending_machine_verification"
+    },
+    {
+      "guide_id": "GUIDE-025",
+      "error_id": "ERR-025",
+      "error_name": "Demagnetising Unit Process Failure",
+      "meaning": "The demagnetising unit may not be completing its intended process or may be reporting an abnormal status.",
+      "symptoms": [
+        "Process does not appear to complete",
+        "Unit displays a fault or warning",
+        "Part flow through the unit is interrupted",
+        "Demagnetising result is uncertain"
+      ],
+      "related_components": ["Demagnetising Unit", "Part Handling Station", "Machine Control System"],
+      "possible_causes": [
+        "Unit power or supply issue",
+        "Process setting or configuration issue",
+        "Part positioning or transfer issue",
+        "Unit hardware fault",
+        "Process completion signal issue if installed"
+      ],
+      "checking_steps": [
+        "Record the exact unit warning or fault message.",
+        "Identify the unit model and nameplate information.",
+        "Observe part positioning and transfer from a safe location.",
+        "Review the approved unit status and process documentation.",
+        "Ask qualified personnel to inspect the equipment."
+      ],
+      "resolution_steps": [
+        "Follow the manufacturer's approved fault-recovery procedure.",
+        "Have qualified personnel inspect power, process settings, and hardware.",
+        "Verify the process using the approved test method and measuring equipment."
+      ],
+      "verification_steps": [
+        "Confirm the unit reports normal status.",
+        "Confirm the process completes according to the manufacturer's procedure.",
+        "Record the verification result using the approved measurement method."
+      ],
+      "safety_precautions": [
+        "Follow the equipment's magnetic-field and electrical safety warnings.",
+        "Keep restricted items and sensitive devices away according to the manufacturer's instructions.",
+        "Do not open or service the unit while energized."
+      ],
+      "required_images": ["Demagnetising unit", "Equipment nameplate", "Unit warning display"],
+      "documentation_status": "pending_machine_verification"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "workflow_name": "Machine Startup Workflow",
+  "version": "1.0",
+  "status": "needs_verification",
+  "steps": [
+    {
+      "step_id": 1,
+      "step_name": "Switch ON Electrical Panel",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 2,
+      "step_name": "Switch ON Press Station Controls",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 3,
+      "step_name": "Start Industrial PC",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 4,
+      "step_name": "Open Cobot Studio and Connect to Robot",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 5,
+      "step_name": "Open Python Inspection Software and Check Camera Connections",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 6,
+      "step_name": "Open Vision Inspection Dashboard",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 7,
+      "step_name": "Select Auto Mode",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 8,
+      "step_name": "Reset Station",
+      "status": "needs_verification"
+    },
+    {
+      "step_id": 9,
+      "step_name": "Start Machine",
+      "status": "needs_verification"
+    }
+  ]
+}
