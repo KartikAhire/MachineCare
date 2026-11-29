@@ -1,12 +1,11 @@
-
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from backend.app.api.routes.errors import router as errors_router
-from backend.app.api.routes.components import router as components_router
-from backend.app.api.routes.troubleshooting import router as troubleshooting_router
-from backend.app.api.routes.machine_workflow import router as workflow_router
-from backend.app.api.routes.incidents import router as incidents_router
+from app.api.routes.errors import router as errors_router
+from app.api.routes.components import router as components_router
+from app.api.routes.troubleshooting import router as troubleshooting_router
+from app.api.routes.machine_workflow import router as workflow_router
+from app.api.routes.incidents import router as incidents_router
 
 
 app = FastAPI(
